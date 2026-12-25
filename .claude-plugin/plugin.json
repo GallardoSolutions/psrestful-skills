@@ -14,5 +14,6 @@
     "rest-api",
     "inventory",
     "purchase-orders"
-  ]
+  ],
+  "license": "MIT"
 }

@@ -22,3 +22,7 @@ A PSRESTful account and an API key, in the environment variable `PSRESTFUL_API_K
 Building a Shopify theme with PromoSync data? That's a different skill: [promosync-skills](https://github.com/GallardoSolutions/promosync-skills).
 
 Changes are in [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE)
