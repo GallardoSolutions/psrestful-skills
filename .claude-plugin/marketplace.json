@@ -1,0 +1,26 @@
+{
+  "name": "psrestful-skills",
+  "owner": {
+    "name": "PSRESTful"
+  },
+  "metadata": {
+    "description": "Skills for coding agents that build on the PSRESTful API."
+  },
+  "plugins": [
+    {
+      "name": "psrestful-api",
+      "source": "./",
+      "description": "Build integrations on the PSRESTful API: products, stock, prices, images, purchase orders, order status and tracking from promotional product suppliers.",
+      "author": {
+        "name": "PSRESTful"
+      },
+      "homepage": "https://docs.psrestful.com",
+      "keywords": [
+        "psrestful",
+        "promostandards",
+        "promotional-products",
+        "rest-api"
+      ]
+    }
+  ]
+}

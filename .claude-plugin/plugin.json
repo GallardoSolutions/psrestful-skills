@@ -1,0 +1,18 @@
+{
+  "name": "psrestful-api",
+  "version": "1.0.0",
+  "description": "Build integrations on the PSRESTful API: products, stock, prices, images, purchase orders, order status and tracking from promotional product suppliers.",
+  "author": {
+    "name": "PSRESTful"
+  },
+  "homepage": "https://docs.psrestful.com",
+  "repository": "https://github.com/GallardoSolutions/psrestful-skills",
+  "keywords": [
+    "psrestful",
+    "promostandards",
+    "promotional-products",
+    "rest-api",
+    "inventory",
+    "purchase-orders"
+  ]
+}
