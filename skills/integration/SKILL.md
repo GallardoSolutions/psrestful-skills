@@ -22,7 +22,7 @@ If a route or a parameter isn't there, it doesn't exist. The API ignores a query
 
 ## Rules that prevent the usual mistakes
 
-1. **A 200 can be a supplier's error.** Check the message field before you use the data. See [responses.md](responses.md).
+1. **A 200 can be a supplier's error.** Check the message field before you use the data. See [responses.md](responses.md), and [supplier-codes.md](supplier-codes.md) for what each code means.
 2. **A purchase order is real unless you say otherwise, and sometimes even then.** Never send one without the user's clear approval. See [purchase-orders.md](purchase-orders.md).
 3. **Unknown stock isn't zero.** A missing or null quantity means the supplier didn't say.
 4. **Supplier codes have exact capitals.** Get them from `code` in `GET /extra/v2/suppliers`.
@@ -62,6 +62,7 @@ The `/extra/v2` product and stock routes come with the Premium plan and up. The 
 ## Reference files
 
 - [responses.md](responses.md): answer shapes, the three places an error can be, HTTP codes, limits and retries
+- [supplier-codes.md](supplier-codes.md): the PromoStandards codes in `ServiceMessage` and `ErrorMessage`, by service, and what to do with each
 - [recipes.md](recipes.md): stock sync, order tracking, prices and catalog import, with code
 - [purchase-orders.md](purchase-orders.md): read before writing any code that sends an order
 - [product-images.md](product-images.md): matching images to colors when suppliers fill in the data differently

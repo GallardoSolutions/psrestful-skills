@@ -13,7 +13,7 @@ To check the code without sending anything, validate the body against the schema
 
 ## After you send it
 
-- A 200 with a `transactionId` means that the supplier received the order. Save it with your order number. A 200 can also carry an error in `ServiceMessageArray`.
+- A 200 with a `transactionId` means that the supplier received the order. Save it with your order number. A 200 can also carry an error in `ServiceMessageArray`: code 200 there means a duplicated order that was **not** submitted, and 250 means received with a possible delay. See [supplier-codes.md](supplier-codes.md).
 - **After a timeout, a 502, a 504, or a 400 that doesn't say what to correct, the supplier may already have the order.** Never retry automatically. Ask for its status by order number, and have the user check with the supplier. A status search that finds nothing doesn't prove that the order didn't arrive.
 - Save the order number before the call, so there's something to search for.
 

@@ -22,7 +22,7 @@ A supplier that doesn't know the product, or has nothing for the question, often
 | Prices, FOB points, charges, decoration locations and colors | `ErrorMessage` with `code` and `description` |
 | Images | `errorMessage`, with a small `e` |
 
-`severity` can be `Information` or `Warning` next to good data, so treat a message as a failure only when it's an `Error` or the data is missing. In a sync, log the product and go on. One bad product must not stop the rest.
+`severity` can be `Information` or `Warning` next to good data, so treat a message as a failure only when it's an `Error` or the data is missing. The codes depend on the service: see [supplier-codes.md](supplier-codes.md). In a sync, log the product and go on, except for a login code (100, 104, 105 or 110): then stop. One bad product must not stop the rest.
 
 ## HTTP codes
 
